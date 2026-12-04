@@ -27,12 +27,9 @@
   <defaultLanguage>en</defaultLanguage>
   <translation>1</translation>
   <creator>xwiki:XWiki.Admin</creator>
-  <creationDate>1457091966000</creationDate>
   <parent>NotesCode.WebHome</parent>
   <author>xwiki:XWiki.Admin</author>
   <contentAuthor>xwiki:XWiki.Admin</contentAuthor>
-  <date>1457092108000</date>
-  <contentUpdateDate>1457092108000</contentUpdateDate>
   <version>1.1</version>
   <title/>
   <comment/>
@@ -42,4 +39,4 @@
   <content>notes.app.title=笔记
 notes.app.info=这个应用程序的目的是汇集当前的文档。
 </content>
-  </xwikidoc>
+</xwikidoc>

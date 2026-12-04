@@ -27,12 +27,9 @@
   <defaultLanguage>en</defaultLanguage>
   <translation>1</translation>
   <creator>xwiki:XWiki.Admin</creator>
-  <creationDate>1457091966000</creationDate>
   <parent>NotesCode.WebHome</parent>
   <author>xwiki:XWiki.Admin</author>
   <contentAuthor>xwiki:XWiki.Admin</contentAuthor>
-  <date>1457092108000</date>
-  <contentUpdateDate>1457092108000</contentUpdateDate>
   <version>1.1</version>
   <title/>
   <comment/>
@@ -42,4 +39,4 @@
   <content>notes.app.title=노트
 notes.app.info=이 응용 프로그램은 현재 문서를 함께 가져오는 것을 목표로 합니다.
 </content>
-  </xwikidoc>
+</xwikidoc>

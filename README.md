@@ -7,7 +7,7 @@ This application helps the user to see all the pages created in the "Notes" spac
 * [Issue Tracker](http://jira.xwiki.org/browse/NOTES)
 * Communication: [Mailing List](http://dev.xwiki.org/xwiki/bin/view/Community/MailingLists>), [IRC]( http://dev.xwiki.org/xwiki/bin/view/Community/IRC)
 * [Development Practices](http://dev.xwiki.org)
-* Minimal XWiki version supported: XWiki 7.2
+* Minimal XWiki version supported: XWiki 16.10.0
 * License: LGPL 2.1+.
 * [Translations](http://l10n.xwiki.org/xwiki/bin/view/Contrib/NotesApplication)
 * Sonar Dashboard: N/A

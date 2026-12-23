@@ -37,5 +37,6 @@
   <syntaxId>xwiki/2.1</syntaxId>
   <hidden>true</hidden>
   <content>notes.app.title=Notes
-notes.app.info=Cet espace vise à rassembler les documents de travail.</content>
+notes.app.info=L'objectif de cet application est de rassembler les documents.
+</content>
 </xwikidoc>
